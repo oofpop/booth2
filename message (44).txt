@@ -146,7 +146,7 @@ local Config = {
             ["Overcharged Robot"] = 200,
             ["Surge Dragon"] = 20,
 
-            ["2026 Balloons"] = 75
+            ["2026 Balloons"] = 75,
             ["Jackpot"] = 260,
             ["Fortunate Calico"] = 100,
             ["SUPER Luckyblock"] = 15,
@@ -2292,3 +2292,4 @@ log("INFO", "=================================")
 applyPerformanceOptimizations()
 
 PlazaBot.Run()
+
